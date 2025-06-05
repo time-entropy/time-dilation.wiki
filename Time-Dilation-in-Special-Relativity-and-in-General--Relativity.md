@@ -1,4 +1,6 @@
-1. # Special Relativistic Time Dilation: A Dynamic Perception of Frequency Modulation 
+### Time Dilation in Special Relativity and in General Relativity
+
+1.# Special Relativistic Time Dilation: A Dynamic Perception of Frequency Modulation 
 
 In special relativity, time dilation arises from the interplay between the observer's inertial frame and the light propagation dynamics of the observed object. Crucially, it reflects a perceptual frequency shift rather than an absolute change in time flow. 
 
