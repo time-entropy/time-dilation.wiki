@@ -1,6 +1,6 @@
 ### Time Dilation in Special Relativity and in General Relativity
 
-1.# Special Relativistic Time Dilation: A Dynamic Perception of Frequency Modulation 
+# 1. Special Relativistic Time Dilation: A Dynamic Perception of Frequency Modulation 
 
 In special relativity, time dilation arises from the interplay between the observer's inertial frame and the light propagation dynamics of the observed object. Crucially, it reflects a perceptual frequency shift rather than an absolute change in time flow. 
 
@@ -12,7 +12,7 @@ While the mathematical derivation process aligns with standard special relativit
 Time dilation and length contraction emerge purely as observer-dependent measurement consequences
 Originate from information transmission constraints via discrete light-signal counting
 
-2.#  General Relativistic Time Dilation: Elastic Spacetime and SEQ Resonance Suppression
+# 2. General Relativistic Time Dilation: Elastic Spacetime and SEQ Resonance Suppression
 Gravitational (or equivalent gravitational) time dilation stems from the local deformation of the SEQ network's elastic structure, directly linking gravity to spacetime's quantum mechanical properties:
 
 * SU(3)-Mediated Spacetime Strain: Mass-energy compresses local SEQ networks via SU(3) color interactions, storing energy as spatial strain (mass) while inducing external spacetime stretching (gravity). This anisotropic compression modifies the equilibrium spacing between SEQs, generating tension akin to a loaded spring.
